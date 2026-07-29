@@ -4,10 +4,10 @@
  */
 
 // ----- การเชื่อมต่อฐานข้อมูล -----
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'scimath_test');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_HOST', '	sql306.infinityfree.com');
+define('DB_NAME', 'if0_42448366_test');
+define('DB_USER', '	if0_42448366');
+define('DB_PASS', 'tampkittakhon05');
 define('DB_CHARSET', 'utf8mb4');
 
 // ----- ที่อยู่เว็บไซต์ -----
